@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "topic": "Artificial Intelligence",
+    "keywords": ["ai", "artificial intelligence"],
+    "definition": "Artificial Intelligence (AI) is the simulation of human intelligence processes by computer systems, including learning, reasoning, and self-correction.",
+    "explanation": "AI works by using large datasets to train algorithms that can recognize patterns, make decisions, and solve problems. It mimics cognitive functions like learning from experience, understanding natural language, and recognizing objects. AI is broadly categorized into Narrow AI (designed for specific tasks like facial recognition) and General AI (hypothetical systems that match human-level intelligence across all tasks). Modern AI relies heavily on machine learning and deep learning to improve performance over time without being explicitly reprogrammed."
+  },
+  {
+    "id": 2,
+    "topic": "Machine Learning",
+    "keywords": ["machine learning", "ml"],
+    "definition": "Machine Learning is a subset of AI that enables systems to automatically learn and improve from experience without being explicitly programmed.",
+    "explanation": "Machine Learning works by feeding data into algorithms that identify patterns and make decisions with minimal human intervention. There are three main types: Supervised Learning (trained on labeled data), Unsupervised Learning (finds hidden patterns in unlabeled data), and Reinforcement Learning (learns by trial and error using rewards and penalties). ML powers recommendations on Netflix, spam filters in Gmail, fraud detection in banks, and much more. The more data a model receives, the better it generally performs."
+  },
+  {
+    "id": 3,
+    "topic": "Deep Learning",
+    "keywords": ["deep learning", "dl", "deep neural"],
+    "definition": "Deep Learning is a subset of machine learning that uses multi-layered artificial neural networks to model and understand complex patterns in data.",
+    "explanation": "Deep Learning is inspired by the structure of the human brain. It uses neural networks with many layers (hence 'deep') to process raw data like images, audio, and text. Each layer learns increasingly abstract features — for example, in image recognition, early layers detect edges, middle layers detect shapes, and deeper layers recognize objects. Deep Learning powers technologies like ChatGPT, image generators, voice assistants, and self-driving cars. It requires large amounts of data and powerful GPUs to train effectively."
+  },
+  {
+    "id": 4,
+    "topic": "Neural Network",
+    "keywords": ["neural network", "neural net", "neuron", "neurons"],
+    "definition": "A Neural Network is a series of algorithms that attempt to recognize underlying relationships in data through a process that mimics the way the human brain operates.",
+    "explanation": "Neural Networks consist of layers of interconnected nodes (neurons). Data enters through the input layer, gets processed through hidden layers where weights are applied and adjusted, and produces an output. During training, the network adjusts its weights using a process called backpropagation to minimize errors. Neural networks can learn to classify images, translate languages, generate text, and even compose music. They are the foundational building blocks of modern AI systems including GPT models and image generators."
+  },
+  {
+    "id": 5,
+    "topic": "Natural Language Processing",
+    "keywords": ["nlp", "natural language processing", "natural language", "language model"],
+    "definition": "Natural Language Processing (NLP) is a branch of AI that enables computers to understand, interpret, and generate human language in a meaningful way.",
+    "explanation": "NLP bridges the gap between human communication and machine understanding. It involves tasks like tokenization (breaking text into words), sentiment analysis, named entity recognition, and text generation. NLP powers chatbots, search engines, language translation tools, and voice assistants. Modern NLP is dominated by transformer-based models like BERT and GPT, which are pre-trained on massive text corpora and fine-tuned for specific tasks. These models understand context across long passages of text, enabling human-like conversation."
+  },
+  {
+    "id": 6,
+    "topic": "GPT",
+    "keywords": ["gpt", "gpt-4", "gpt model", "chatgpt", "generative pre-trained"],
+    "definition": "GPT (Generative Pre-trained Transformer) is a type of large language model developed by OpenAI that generates coherent, human-like text based on input prompts.",
+    "explanation": "GPT models are trained on vast amounts of internet text using a transformer architecture. The 'pre-trained' aspect means the model first learns general language patterns, then gets fine-tuned for specific tasks. GPT uses an attention mechanism to understand relationships between words across long contexts. GPT-4, the latest major version, can write essays, generate code, answer questions, and hold conversations. ChatGPT is a product built on top of GPT models with added safety tuning (RLHF) to make responses helpful and safe."
+  },
+  {
+    "id": 7,
+    "topic": "Generative AI",
+    "keywords": ["generative ai", "gen ai", "generate", "image generation", "content generation"],
+    "definition": "Generative AI refers to AI systems that can create new content — including text, images, audio, video, and code — that did not previously exist.",
+    "explanation": "Generative AI uses models like GANs (Generative Adversarial Networks), VAEs (Variational Autoencoders), and diffusion models to produce realistic new content. Text generators like ChatGPT, image creators like Midjourney and DALL·E, and music generators like Suno all fall under generative AI. These models learn the statistical structure of their training data and then sample from that learned distribution to create new, original outputs. Generative AI is transforming creative industries, software development, and content production at large scale."
+  },
+  {
+    "id": 8,
+    "topic": "Large Language Model",
+    "keywords": ["llm", "large language model", "language model", "foundation model"],
+    "definition": "A Large Language Model (LLM) is an AI model trained on massive text datasets to understand and generate human language across a wide variety of tasks.",
+    "explanation": "LLMs are built using transformer architectures and trained on hundreds of billions of words from books, websites, code, and more. They learn to predict the next word in a sequence, which — at scale — leads to emergent capabilities like reasoning, summarization, and coding. Famous LLMs include GPT-4, Claude, Gemini, and LLaMA. LLMs can be prompted without any task-specific training (zero-shot), given examples (few-shot), or fine-tuned on specialized data. They are the backbone of most modern AI assistants and automation tools."
+  },
+  {
+    "id": 9,
+    "topic": "Transformer",
+    "keywords": ["transformer", "attention mechanism", "self-attention", "attention"],
+    "definition": "A Transformer is a neural network architecture that uses self-attention mechanisms to process sequential data, forming the foundation of most modern AI language models.",
+    "explanation": "Introduced in the 2017 paper 'Attention Is All You Need', the transformer replaced older RNN-based models. Its key innovation is the self-attention mechanism, which allows the model to weigh the relevance of each word in a sequence relative to all other words simultaneously — enabling it to understand long-range context. Transformers are parallelizable, making them highly efficient to train on GPUs. They power virtually every major AI model today including BERT, GPT, Claude, and T5. The encoder processes input; the decoder generates output, and many models use just one or the other."
+  },
+  {
+    "id": 10,
+    "topic": "Reinforcement Learning",
+    "keywords": ["reinforcement learning", "rl", "reward", "agent", "policy"],
+    "definition": "Reinforcement Learning is a type of machine learning where an agent learns to make decisions by performing actions in an environment to maximize a cumulative reward.",
+    "explanation": "In reinforcement learning, an agent observes its environment, takes actions, and receives rewards or penalties. Over time, it learns a policy — a strategy for choosing actions — that maximizes long-term reward. RL is used to train game-playing agents (AlphaGo, OpenAI Five), robotic systems, recommendation engines, and in fine-tuning LLMs (RLHF — Reinforcement Learning from Human Feedback). RLHF is the key technique used to make models like ChatGPT and Claude safer and more aligned with human preferences."
+  },
+  {
+    "id": 11,
+    "topic": "Computer Vision",
+    "keywords": ["computer vision", "image recognition", "object detection", "cv"],
+    "definition": "Computer Vision is a field of AI that trains computers to interpret and understand visual information from the world, such as images and videos.",
+    "explanation": "Computer Vision enables machines to 'see' by processing pixel data through convolutional neural networks (CNNs) or vision transformers (ViTs). Tasks include image classification, object detection, facial recognition, semantic segmentation, and video analysis. It powers self-driving car cameras, medical image diagnosis, factory quality control, augmented reality, and facial unlock on smartphones. Modern vision models like CLIP and SAM (Segment Anything Model) can understand images in relation to natural language, bridging vision and language AI."
+  },
+  {
+    "id": 12,
+    "topic": "Prompt Engineering",
+    "keywords": ["prompt", "prompt engineering", "prompting", "zero-shot", "few-shot"],
+    "definition": "Prompt Engineering is the practice of designing and refining inputs (prompts) given to AI language models to produce desired, high-quality outputs.",
+    "explanation": "Since LLMs are sensitive to how questions are phrased, prompt engineering is a critical skill. Techniques include zero-shot prompting (asking directly), few-shot prompting (providing examples), chain-of-thought prompting (asking the model to reason step-by-step), and role prompting (assigning the model a persona). Well-crafted prompts can dramatically improve accuracy, creativity, and safety of AI responses. Prompt engineering is increasingly important in fields like legal, medical, and software development where precision matters."
+  },
+  {
+    "id": 13,
+    "topic": "Overfitting",
+    "keywords": ["overfitting", "overfit", "generalization", "bias variance"],
+    "definition": "Overfitting occurs when a machine learning model learns the training data too well, including its noise and outliers, causing poor performance on new, unseen data.",
+    "explanation": "An overfitted model has high accuracy on training data but fails to generalize to new data. It's like a student who memorizes answers to practice questions without understanding the concepts. Causes include too complex a model, too little training data, or training for too many iterations. Solutions include regularization (L1/L2), dropout (randomly disabling neurons during training), early stopping, cross-validation, and using more training data. The opposite issue — underfitting — occurs when the model is too simple to capture patterns in the data."
+  },
+  {
+    "id": 14,
+    "topic": "Hallucination",
+    "keywords": ["hallucination", "hallucinate", "fabrication", "confabulation"],
+    "definition": "AI hallucination refers to the phenomenon where an AI model generates information that sounds plausible but is factually incorrect or entirely fabricated.",
+    "explanation": "LLMs predict text statistically without a true understanding of facts. When they lack knowledge about a topic, they may still generate confident-sounding but false information — a hallucination. This is a major challenge for deploying AI in high-stakes fields like medicine, law, and news. Mitigation strategies include retrieval-augmented generation (RAG), where the model retrieves real documents before answering, grounding outputs in verifiable sources, and using uncertainty signals. Users should always verify AI-generated factual claims against reliable sources."
+  },
+  {
+    "id": 15,
+    "topic": "Retrieval Augmented Generation",
+    "keywords": ["rag", "retrieval augmented generation", "retrieval", "knowledge base"],
+    "definition": "Retrieval-Augmented Generation (RAG) is a technique that combines AI text generation with real-time retrieval of relevant documents to improve factual accuracy.",
+    "explanation": "RAG works in two steps: first, a retrieval system fetches relevant documents from a knowledge base (using vector search); then, the LLM uses those documents as context to generate an accurate, grounded answer. This reduces hallucinations by anchoring the model to real information. RAG is used in enterprise AI assistants, customer support bots, and research tools. It's more cost-effective than fine-tuning because you can update the knowledge base without retraining the model. Tools like LangChain and LlamaIndex make building RAG pipelines easier."
+  }
+]
